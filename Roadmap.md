@@ -24,3 +24,4 @@
 ### Misc
 - Accept user input of specific species/reactions to calc (after a model was generated) - just spawn ARC
 - Unconverged/non-physical species
+- Add versioneer
