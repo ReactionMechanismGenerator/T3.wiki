@@ -1,13 +1,17 @@
 # T3's Roadmap
 
-### RMG-db
-- add reactions as training
-- identify missing GAV and fit them only
-
 ### SA
 - SA via RMG/RMS/Cantera (using Adapters)
 - global SA
 - SA for igD, SL, ESR
+
+### UA
+- add the RMG UA script (local/global?)
+- decide on metrics to determine which species to calculate
+
+### RMG-db
+- add reactions as training
+- identify missing GAV and fit them only
 
 ### Report
 - simulate via RMG/RMS/Cantera (profiles, fluxes)
