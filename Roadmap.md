@@ -1,5 +1,10 @@
 # T3's Roadmap
 
+### T3 Design
+- Standardize new T3 input yml file that includes section for RMG, ARC, and T3 parameters
+- Allow T3 to function from input file or from API
+- Add RMG input file writer
+
 ### SA
 - SA via RMG/RMS/Cantera (using Adapters)
 - global SA
