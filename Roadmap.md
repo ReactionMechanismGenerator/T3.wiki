@@ -1,7 +1,7 @@
 # T3's Roadmap
 
 ### T3 Design
-- 10) Standardize new T3 input yml file that includes section for RMG, ARC, and T3 parameters
+- 10 Standardize new T3 input yml file that includes section for RMG, ARC, and T3 parameters
 - 10) Allow T3 to function from input file or from API
 - Add RMG input file writer
 
