@@ -6,7 +6,7 @@
 - Add RMG input file writer
 
 ### SA
-- 20 SA via RMG/RMS/Cantera (using Adapters)
+- 20 SA via RMG/RMS/Cantera maybe also Chemkin
 - 70 global SA
 - 22 SA for igD, SL, ESR
 
