@@ -29,3 +29,4 @@
 ### Misc
 - 10 Accept user input of specific species/reactions to calc (after a model was generated) - just spawn ARC
 - 35 Unconverged/non-physical species
+- Add TUMME: https://comp.chem.umn.edu/tumme/
