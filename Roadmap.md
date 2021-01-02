@@ -1,26 +1,26 @@
 # T3's Roadmap
 
 ### SA
-- 20 SA via RMG/RMS/Cantera maybe also Chemkin
-- 70 global SA
-- 22 SA for igD, SL, ESR
+- SA via RMG/RMS/Cantera maybe also Chemkin
+- global SA
+- SA for igD, SL, ESR
 
 ### UA
-- 72 add the RMG UA script (local/global?)
-- 30 decide on metrics to determine which species to calculate. If GAV has missing values, prioritize these calculations. 
+- add the RMG UA script (local/global?)
+- decide on metrics to determine which species to calculate. If GAV has missing values, prioritize these calculations. 
 
 ### RMG-db
-- 75 add reactions as training
-- 32 identify missing GAV and fit them only
+- add reactions as training
+- identify missing GAV and fit them only
 
 ### Report
-- 40 simulate via RMG/RMS/Cantera (profiles, fluxes)
-- 80 observable evolution throughout the iterations
-- 82 model statistics
+- simulate via RMG/RMS/Cantera (profiles, fluxes)
+- observable evolution throughout the iterations
+- model statistics
 
 ### GUI
-- 60 a web-based app for status indication
+- a web-based app for status indication
 
 ### Misc
-- 35 Unconverged/non-physical species
+- Unconverged/non-physical species
 - Add TUMME: https://comp.chem.umn.edu/tumme/
