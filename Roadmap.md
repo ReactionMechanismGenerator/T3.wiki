@@ -6,7 +6,7 @@
 - SA for igD, SL, ESR
 
 ### UA
-- add the RMG UA script (local/global?)
+- add the RMG UA script (local/[global UA](https://www.scopus.com/record/display.uri?eid=2-s2.0-33746456870&origin=inward)?)
 - decide on metrics to determine which species to calculate. If GAV has missing values, prioritize these calculations. 
 
 ### RMG-db
