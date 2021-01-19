@@ -24,3 +24,4 @@
 ### Misc
 - Unconverged/non-physical species
 - Add TUMME: https://comp.chem.umn.edu/tumme/
+- Add an adapter for Ember: https://doi.org/10.1016/j.combustflame.2018.05.001
