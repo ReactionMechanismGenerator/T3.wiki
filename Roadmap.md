@@ -26,3 +26,4 @@
 - Unconverged/non-physical species
 - Add TUMME: https://comp.chem.umn.edu/tumme/
 - Add an adapter for Ember: https://doi.org/10.1016/j.combustflame.2018.05.001
+- Identify why an RMG model crushed: https://github.com/ReactionMechanismGenerator/ReactionMechanismSimulator.jl/pull/99
